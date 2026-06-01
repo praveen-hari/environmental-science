@@ -1,0 +1,19 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Extracted content (large files)
+extracted_images/
+extracted_text/
+
+# PDF source files
+*.pdf
+
+# MkDocs build output
+site/
+
+# OS files
+.DS_Store
+Thumbs.db

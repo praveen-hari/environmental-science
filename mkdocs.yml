@@ -1,0 +1,58 @@
+site_name: Environmental Education – Exam Notes
+site_description: MkDocs-ready exam preparation notes for Environmental Education
+site_author: Student Notes
+
+theme:
+  name: material
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.tabs.link
+    - toc.integrate
+  palette:
+    - scheme: default
+      primary: green
+      accent: light green
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: green
+      accent: light green
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  font:
+    text: Roboto
+    code: Roboto Mono
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - tables
+  - attr_list
+  - md_in_html
+  - toc:
+      permalink: true
+
+plugins:
+  - search
+
+nav:
+  - Home: index.md
+  - Unit 1 – Environmental Education: unit-1.md
+  - Unit 2 – Natural Resources, Problems and Solutions: unit-2.md
+  - Unit 3 – Environmental Pollution, Hazards and Disaster Management: unit-3.md
+  - Unit 4 – Environmental Problems, Policies and Protection: unit-4.md
+  - Unit 5 – Environmental Education in the School Curriculum: unit-5.md
